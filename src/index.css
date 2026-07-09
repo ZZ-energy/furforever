@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #005ab4;
+  --color-primary-container: #1275e2;
+  --color-secondary: #465f88;
+  --color-tertiary: #964400;
+  --color-app-bg: #f9f9ff;
+  --color-surface: #ffffff;
+  --color-surface-dim: #d7dae3;
+  --color-surface-container: #ebedf7;
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+/* Custom scrollbar and minor visual adjustments to look like a true phone screen wrapper or clean mobile canvas */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #c1c6d5;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a1a6b5;
+}

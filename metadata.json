@@ -1,0 +1,6 @@
+{
+  "name": "FurForever",
+  "description": "A elegant and modern corporate professional pet adoption platform to find your new furry friends.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
